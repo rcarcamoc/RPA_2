@@ -1,0 +1,20 @@
+{
+  "id": "dummy_module",
+  "name": "Dummy Module",
+  "version": "1.0.0",
+  "description": "A dummy module for testing.",
+  "author": "Jules",
+  "entry_point": "main.py::main",
+  "dependencies": [],
+  "inputs": {
+    "param1": {"type": "string", "required": true}
+  },
+  "outputs": {
+    "output1": {"type": "string", "description": "Dummy output"}
+  },
+  "timeout": 60,
+  "retry_count": 1,
+  "env_variables": {
+    "LOG_LEVEL": "DEBUG"
+  }
+}

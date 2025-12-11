@@ -1,0 +1,17 @@
+{
+  "id": "move_file",
+  "name": "Move File",
+  "version": "1.0.0",
+  "description": "Moves a file from a source to a destination.",
+  "author": "Built-in",
+  "entry_point": "main.py::move_file",
+  "dependencies": [],
+  "inputs": {
+    "source": {"type": "string", "required": true},
+    "destination": {"type": "string", "required": true}
+  },
+  "outputs": {},
+  "timeout": 60,
+  "retry_count": 1,
+  "env_variables": {}
+}

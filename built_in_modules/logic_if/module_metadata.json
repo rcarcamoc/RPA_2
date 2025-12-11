@@ -1,0 +1,20 @@
+{
+  "id": "if_condition",
+  "name": "IF Condition",
+  "version": "1.0.0",
+  "description": "Checks if a variable meets a condition and directs the flow.",
+  "author": "Built-in",
+  "entry_point": "main.py::evaluate_condition",
+  "dependencies": [],
+  "inputs": {
+    "variable": {"type": "any", "required": true},
+    "operator": {"type": "string", "required": true, "default": "=="},
+    "value_to_compare": {"type": "any", "required": true},
+    "next_node_if_true": {"type": "string", "required": true},
+    "next_node_if_false": {"type": "string", "required": true}
+  },
+  "outputs": {},
+  "timeout": 60,
+  "retry_count": 1,
+  "env_variables": {}
+}

@@ -1,0 +1,18 @@
+{
+  "id": "switch_case",
+  "name": "SWITCH/CASE",
+  "version": "1.0.0",
+  "description": "Directs the flow based on the value of a variable.",
+  "author": "Built-in",
+  "entry_point": "main.py::switch_case",
+  "dependencies": [],
+  "inputs": {
+    "variable": {"type": "any", "required": true},
+    "cases": {"type": "dict", "required": true},
+    "default_node": {"type": "string", "required": true}
+  },
+  "outputs": {},
+  "timeout": 60,
+  "retry_count": 1,
+  "env_variables": {}
+}

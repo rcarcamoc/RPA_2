@@ -1,0 +1,20 @@
+{
+  "id": "http_request",
+  "name": "HTTP Request",
+  "version": "1.0.0",
+  "description": "Performs an HTTP GET or POST request.",
+  "author": "Built-in",
+  "entry_point": "main.py::http_request",
+  "dependencies": [],
+  "inputs": {
+    "url": {"type": "string", "required": true},
+    "method": {"type": "string", "required": false, "default": "GET"},
+    "payload": {"type": "dict", "required": false}
+  },
+  "outputs": {
+    "response": {"type": "dict", "description": "The JSON response from the server."}
+  },
+  "timeout": 60,
+  "retry_count": 1,
+  "env_variables": {}
+}

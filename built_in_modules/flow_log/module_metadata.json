@@ -1,0 +1,16 @@
+{
+  "id": "log",
+  "name": "Log Message",
+  "version": "1.0.0",
+  "description": "Prints a message to the console.",
+  "author": "Built-in",
+  "entry_point": "main.py::log",
+  "dependencies": [],
+  "inputs": {
+    "message": {"type": "string", "required": true}
+  },
+  "outputs": {},
+  "timeout": 60,
+  "retry_count": 1,
+  "env_variables": {}
+}

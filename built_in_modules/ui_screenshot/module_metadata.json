@@ -1,0 +1,16 @@
+{
+  "id": "screenshot",
+  "name": "Take Screenshot",
+  "version": "1.0.0",
+  "description": "Takes a screenshot of the entire screen.",
+  "author": "Built-in",
+  "entry_point": "main.py::screenshot",
+  "dependencies": [],
+  "inputs": {
+    "filepath": {"type": "string", "required": true}
+  },
+  "outputs": {},
+  "timeout": 60,
+  "retry_count": 1,
+  "env_variables": {}
+}

@@ -1,0 +1,18 @@
+{
+  "id": "ocr_read",
+  "name": "Read Text from Image (OCR)",
+  "version": "1.0.0",
+  "description": "Uses OCR to extract text from an image file.",
+  "author": "Built-in",
+  "entry_point": "main.py::ocr_read",
+  "dependencies": [],
+  "inputs": {
+    "filepath": {"type": "string", "required": true}
+  },
+  "outputs": {
+    "text": {"type": "string", "description": "The extracted text."}
+  },
+  "timeout": 60,
+  "retry_count": 1,
+  "env_variables": {}
+}

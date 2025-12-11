@@ -1,0 +1,18 @@
+{
+  "id": "write_file",
+  "name": "Write File",
+  "version": "1.0.0",
+  "description": "Writes content to a file.",
+  "author": "Built-in",
+  "entry_point": "main.py::write_file",
+  "dependencies": [],
+  "inputs": {
+    "filepath": {"type": "string", "required": true},
+    "content": {"type": "string", "required": true},
+    "append": {"type": "boolean", "required": false, "default": false}
+  },
+  "outputs": {},
+  "timeout": 60,
+  "retry_count": 1,
+  "env_variables": {}
+}

@@ -1,0 +1,18 @@
+{
+  "id": "read_file",
+  "name": "Read File",
+  "version": "1.0.0",
+  "description": "Reads the content of a file.",
+  "author": "Built-in",
+  "entry_point": "main.py::read_file",
+  "dependencies": [],
+  "inputs": {
+    "filepath": {"type": "string", "required": true}
+  },
+  "outputs": {
+    "content": {"type": "string", "description": "The content of the file."}
+  },
+  "timeout": 60,
+  "retry_count": 1,
+  "env_variables": {}
+}

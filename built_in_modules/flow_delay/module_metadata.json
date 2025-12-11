@@ -1,0 +1,16 @@
+{
+  "id": "delay",
+  "name": "Delay",
+  "version": "1.0.0",
+  "description": "Pauses the execution for a specified number of seconds.",
+  "author": "Built-in",
+  "entry_point": "main.py::delay",
+  "dependencies": [],
+  "inputs": {
+    "seconds": {"type": "int", "required": true, "default": 1}
+  },
+  "outputs": {},
+  "timeout": 60,
+  "retry_count": 1,
+  "env_variables": {}
+}
